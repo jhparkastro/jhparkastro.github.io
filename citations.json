@@ -109,5 +109,9 @@
     "1c": 36
   },
   "updated": "2026-12-17 12:19 UTC",
-  "status": "ok"
+  "last_attempt": "2026-12-18 11:56 UTC",
+  "status": "stale",
+  "missing": [
+    "first_author:4"
+  ]
 }
